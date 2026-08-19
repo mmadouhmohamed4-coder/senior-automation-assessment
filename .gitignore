@@ -1,0 +1,12 @@
+target/
+.idea/
+.vscode/
+*.iml
+.DS_Store
+allure-report/
+allure-results/
+screenshots/
+*.log
+*.apk
+*.ipa
+.env
